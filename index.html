@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Oladimeji Olaoye David, Creative Content Producer, AI Video Creator and Editor based in Lagos, Nigeria.">
+<meta name="theme-color" content="#0b0b0c">
+<title>Oladimeji Olaoye David | Creative Content Producer</title>
+<style>
+:root{--bg:#0b0b0c;--panel:#141416;--panel2:#19191c;--gold:#d6b46a;--gold2:#f0d99d;--text:#f5f2eb;--muted:#b6b1a7;--line:rgba(214,180,106,.22);--max:1160px}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit} .container{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,11,12,.91);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:800;letter-spacing:.12em;color:var(--gold);text-decoration:none;font-size:1.1rem}
+nav{display:flex;gap:22px;flex-wrap:wrap} nav a{font-size:.83rem;color:var(--muted);text-decoration:none} nav a:hover,.text-link:hover{color:var(--gold2)}
+.hero{padding:78px 0 86px;background:radial-gradient(ellipse at 78% 35%,rgba(214,180,106,.13),transparent 38%),linear-gradient(135deg,#101012,#0b0b0c 65%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:54px}
+.kicker,.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.13em;font-size:.72rem;font-weight:700}
+h1,h2,h3,p{margin-top:0} h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.8rem,6vw,5.6rem);line-height:1.04;letter-spacing:-.04em;margin:18px 0}
+h1 em{font-style:normal;color:var(--gold2)} .role{font-size:1.05rem;color:#e5dfd2;font-weight:600} .intro{color:var(--muted);max-width:650px;font-size:1.05rem}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:3px;text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:.04em;border:1px solid var(--gold)}
+.btn.primary{background:var(--gold);color:#17130b} .btn.secondary{color:var(--gold2)}
+.portrait-frame{border:1px solid var(--line);padding:10px;max-width:440px;margin-left:auto;background:linear-gradient(145deg,rgba(214,180,106,.16),transparent)}
+.portrait-frame img{display:block;width:100%;height:540px;object-fit:cover;object-position:center 22%;filter:saturate(.88)}
+section{padding:82px 0;border-top:1px solid rgba(255,255,255,.06)} .section-head{max-width:760px;margin-bottom:36px}
+h2{font-family:Georgia,serif;font-size:clamp(2.1rem,4vw,3.4rem);font-weight:500;line-height:1.15;margin:10px 0 14px}
+.lead{font-size:1.08rem;color:#d6d0c5} .muted{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px} .quote{border-left:2px solid var(--gold);padding:18px 24px;color:var(--gold2);font-family:Georgia,serif;font-size:1.4rem;background:linear-gradient(90deg,rgba(214,180,106,.08),transparent)}
+.skill-grid,.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile,.service,.project-card,.contact-card{background:var(--panel);border:1px solid rgba(255,255,255,.07);border-radius:5px}
+.tile{padding:24px} .tile h3,.service h3,.project-copy h3{font-size:1.08rem;margin:0 0 12px} ul{padding-left:19px;color:var(--muted);margin-bottom:0} li{margin:5px 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px} .pill{border:1px solid var(--line);padding:7px 12px;border-radius:30px;color:var(--gold2);font-size:.83rem}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:20px} .project-card{overflow:hidden} .video-wrap{position:relative;aspect-ratio:16/9;background:#050505} .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0} .project-copy{padding:22px} .project-copy p{color:var(--muted);font-size:.91rem;margin:12px 0} .project-copy strong{color:#e7dfcf} .eyebrow span{color:#8c7953;padding:0 5px} .text-link{color:var(--gold2);font-size:.87rem;text-decoration:none;font-weight:700}
+.service{padding:24px} .service p{color:var(--muted);font-size:.92rem} .service h4{font-size:.78rem;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;margin:18px 0 6px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px} .contact-card{padding:28px} .contact-list{display:grid;gap:14px;margin-top:18px} .contact-item span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em} .contact-item a{color:var(--gold2);text-decoration:none;overflow-wrap:anywhere} .cta-band{padding:32px;border:1px solid var(--line);background:linear-gradient(120deg,rgba(214,180,106,.12),rgba(214,180,106,.02));margin-top:24px}
+footer{padding:28px 0;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)} footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.small-note{font-size:.8rem;color:#8f8a80}
+@media(max-width:850px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.portrait-frame{margin:0;max-width:400px}.skill-grid,.service-grid{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.hero{padding-top:52px}nav{gap:12px}}
+@media(max-width:560px){.container{width:min(100% - 30px,var(--max))}.nav{align-items:flex-start;padding:15px 0;flex-direction:column}nav{font-size:.78rem}section{padding:60px 0}.skill-grid,.service-grid{grid-template-columns:1fr}.portrait-frame img{height:440px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home">OOD.</a>
+<nav aria-label="Main navigation">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home" style="border:0">
+<div class="container hero-grid">
+<div>
+<div class="kicker">Creative Content Producer · Lagos, Nigeria</div>
+<h1>Transforming Ideas Into <em>Cinematic Visual Experiences.</em></h1>
+<p class="role">AI Video Creator &amp; Editor</p>
+<p class="intro">I create realistic, visually stunning AI-powered advertisements that bring products, businesses and brands to life.</p>
+<div class="hero-actions"><a class="btn primary" href="#projects">VIEW MY PROJECTS</a><a class="btn secondary" href="#contact">CONTACT ME</a></div>
+</div>
+<div class="portrait-frame"><img src="assets/oladimeji-portrait.webp" alt="Professional portrait of Oladimeji Olaoye David"></div>
+</div></section>
+
+<section id="about"><div class="container">
+<div class="section-head"><div class="kicker">01 / About Me</div><h2>Creativity meets AI-powered storytelling.</h2></div>
+<div class="about-grid">
+<div>
+<p class="lead">I am <strong>Oladimeji Olaoye David</strong>, a Creative Content Producer, AI Video Creator and Editor based in Lagos, Nigeria, with two years of experience producing engaging visual content and cinematic advertisements for businesses and brands.</p>
+<p class="muted">I specialise in AI-powered commercial video production, product advertising, business promotional videos, cinematic storytelling, scriptwriting, AI-generated visuals and professional video editing. My approach combines creativity, artificial intelligence, compelling storytelling and visual effects to transform ideas into realistic, captivating and professionally crafted content.</p>
+<p class="muted">Over the past two years, I have independently completed approximately <strong>30 paid client projects</strong>, working with businesses across different industries, including restaurants, retail, real estate, construction, education and corporate organisations.</p>
+</div>
+<div>
+<p class="muted">I work with creative tools such as Google Flow (Veo), CapCut, ChatGPT, ElevenLabs and Canva to develop advertising concepts and deliver visually compelling content that helps businesses showcase their products, communicate their value and strengthen their brand presence.</p>
+<p class="muted">I hold a Higher National Diploma (HND) in Business Administration and have undertaken professional training in AI Video Creation, Video Editing and Artificial Intelligence at DIG Academy.</p>
+<p class="muted">My professional goal is to continue combining creative innovation and AI technology to produce outstanding visual experiences, help brands communicate more effectively and deliver meaningful creative solutions to clients and organisations.</p>
+<div class="quote">“I believe every great idea deserves an equally impressive visual expression.”</div>
+</div></div></div></section>
+
+<section id="skills"><div class="container">
+<div class="section-head"><div class="kicker">02 / Skills</div><h2>Creative skills and production capabilities.</h2><p class="muted">My skills combine creative development, AI technology, visual storytelling and professional video production.</p></div>
+<div class="skill-grid">
+<div class="tile"><h3>AI Video Production</h3><ul><li>AI commercial video production</li><li>Product advertising videos</li><li>Business promotional videos</li></ul></div>
+<div class="tile"><h3>Video Editing &amp; Post-Production</h3><ul><li>Professional video editing</li><li>Visual effects integration</li><li>Voiceover creation and integration</li></ul></div>
+<div class="tile"><h3>Creative Development</h3><ul><li>Cinematic storytelling</li><li>Creative direction</li><li>Advertising scriptwriting</li><li>Advert conceptualisation</li></ul></div>
+<div class="tile"><h3>AI Image &amp; Graphic Content</h3><ul><li>AI image generation</li><li>Promotional flyer creation</li></ul></div>
+<div class="tile"><h3>Digital &amp; Social Content</h3><ul><li>Social media content creation</li><li>Marketing-focused visual communication</li></ul></div>
+<div class="tile"><h3>Education</h3><ul><li>HND, Business Administration</li><li>DIG Academy training: AI Video Creation, Video Editing and Artificial Intelligence</li></ul></div>
+</div>
+<div class="tools"><span class="pill">Google Flow (Veo)</span><span class="pill">CapCut</span><span class="pill">ChatGPT</span><span class="pill">ElevenLabs</span><span class="pill">Canva</span></div>
+</div></section>
+
+<section id="projects"><div class="container">
+<div class="section-head"><div class="kicker">03 / Selected Projects</div><h2>Client work, brought to life.</h2><p class="muted">Explore selected advertisements, promotional videos and project showcases created for clients. Use the embedded player or open a video directly in Google Drive.</p></div>
+<div class="projects">
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1DYh8T0NREcZ0Q1Iz22-_5dicPwFE3TEy/preview" title="Darby Yoghurt project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">AI-powered commercial advertisement <span>·</span> Approximately 50 seconds</div>
+          <h3>Darby Yoghurt</h3>
+          <p><strong>Objective:</strong> Promote the brand, showcase its yoghurt product and quality, attract new customers, and encourage purchases.</p>
+          <p><strong>My role:</strong> Advertising concept development, scriptwriting, AI image and video generation, creative direction, voiceover creation and integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. The client approved the advertisement and expressed satisfaction with how the product was presented.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1DYh8T0NREcZ0Q1Iz22-_5dicPwFE3TEy/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    
+
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/15CUbxisahOLJDkZChnX-3XF8wdkYlrHr/preview" title="Sholly Industry Tech project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">Corporate promotional video <span>·</span> Approximately 60 seconds</div>
+          <h3>Sholly Industry Tech</h3>
+          <p><strong>Objective:</strong> Introduce the company and its operations, promote its products and services, build corporate visibility, showcase its capabilities, and attract customers and business partners.</p>
+          <p><strong>My role:</strong> Company research, concept development, scriptwriting, scene planning, AI visual and video generation, creative direction, voiceover creation and integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. The client approved the video and praised its quality, creativity, professional presentation and overall delivery.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/15CUbxisahOLJDkZChnX-3XF8wdkYlrHr/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    
+
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1ULeHxVNhrvMeXrJhV3Chhb3NxMhHpAr2/preview" title="2000 Shop project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">AI-powered commercial advertisement <span>·</span> Approximately 60 seconds</div>
+          <h3>2000 Shop</h3>
+          <p><strong>Objective:</strong> Introduce the shop, showcase its products, attract new customers, increase brand awareness and encourage purchases.</p>
+          <p><strong>My role:</strong> Advertising concept development, scriptwriting, AI image and video generation, creative direction, voiceover integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. The client approved the finished video and expressed satisfaction with the overall work.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1ULeHxVNhrvMeXrJhV3Chhb3NxMhHpAr2/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    
+
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1I5nMcD-OJEhsZ7VO44BV0nWHtJCLeOl1/preview" title="Bliss Computers Ltd. project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">Product promotional video <span>·</span> Approximately 60 seconds</div>
+          <h3>Bliss Computers Ltd.</h3>
+          <p><strong>Objective:</strong> Showcase a computer or electronic product, highlight its features and benefits, attract potential buyers, increase product awareness and encourage sales.</p>
+          <p><strong>My role:</strong> Promotional scriptwriting, AI image and video generation, creative direction, voiceover integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. The client approved the finished video and expressed satisfaction with the work.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1I5nMcD-OJEhsZ7VO44BV0nWHtJCLeOl1/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    
+
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1IMMpPKHcYPu5uQYavTxlbdy0HPpPF3Ja/preview" title="Hallmark Tutors project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">Business introduction video <span>·</span> Approximately 50 seconds</div>
+          <h3>Hallmark Tutors</h3>
+          <p><strong>Objective:</strong> Build trust with parents, attract new students, and encourage enquiries or registrations.</p>
+          <p><strong>My role:</strong> Video concept development, scriptwriting, AI image and video generation, creative direction, voiceover integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. The client approved the finished video and expressed satisfaction with the work.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1IMMpPKHcYPu5uQYavTxlbdy0HPpPF3Ja/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    
+
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1HMB9hVfM1WG1hly1ck-PSmo4hqWE0GDA/preview" title="Cooling & Power Ltd. project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">AI-powered commercial advertisement <span>·</span> Approximately 50 seconds</div>
+          <h3>Cooling & Power Ltd.</h3>
+          <p><strong>Objective:</strong> Showcase the company's large diesel generators and solar power solutions, promote its products and services, build brand awareness, and encourage enquiries and purchases.</p>
+          <p><strong>My role:</strong> Advertising concept development, scriptwriting, AI image and video generation, creative direction, voiceover integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. The client approved the advertisement and expressed satisfaction with the overall production.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1HMB9hVfM1WG1hly1ck-PSmo4hqWE0GDA/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    
+
+      <article class="project-card">
+        <div class="video-wrap">
+          <iframe src="https://drive.google.com/file/d/1gFEQ4LUOiuh7qftFz7_pnjcOd-V9lgd5/preview" title="Akbel Construction Ltd. project video" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">Construction project showcase <span>·</span> Approximately 50 seconds</div>
+          <h3>Akbel Construction Ltd.</h3>
+          <p><strong>Objective:</strong> Showcase completed construction projects, demonstrate the company's expertise, attract new clients, build trust and promote its construction services.</p>
+          <p><strong>My role:</strong> Video concept development, scriptwriting, AI image and video generation, creative direction, voiceover integration, and editing.</p>
+          <p><strong>Outcome:</strong> Completed and delivered. Akbel Construction Ltd. approved the finished video and expressed satisfaction with the work.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1gFEQ4LUOiuh7qftFz7_pnjcOd-V9lgd5/view" target="_blank" rel="noopener">Open video in Google Drive ↗</a>
+        </div>
+      </article>
+    </div>
+<p class="small-note" style="margin-top:18px">If a video does not display, check that its Google Drive sharing setting is “Anyone with the link – Viewer”, then refresh this page.</p>
+</div></section>
+
+<section id="services"><div class="container">
+<div class="section-head"><div class="kicker">04 / Services</div><h2>Creative solutions for businesses and brands.</h2><p class="muted">I create visual content that helps clients communicate their value, showcase their offerings and capture audience attention.</p></div>
+<div class="service-grid">
+<div class="service"><h3>AI Commercial Advertisement Production</h3><p>AI-powered commercial advertisements using cinematic scenes, storytelling and professional editing.</p><h4>Who needs it</h4><p>SMEs, product manufacturers, retailers, restaurants, corporate organisations and entrepreneurs.</p></div>
+<div class="service"><h3>Product Promotional Videos</h3><p>Promotional videos that highlight products, features and benefits in an engaging way.</p><h4>Who needs it</h4><p>Manufacturers, retailers, electronics stores, beauty brands, food businesses and distributors.</p></div>
+<div class="service"><h3>Business Promotional &amp; Introduction Videos</h3><p>Videos that explain what a company does, present its services and communicate its strengths.</p><h4>Who needs it</h4><p>Start-ups, established businesses, corporate organisations, educational institutions and service providers.</p></div>
+<div class="service"><h3>Construction &amp; Real Estate Project Showcases</h3><p>Visual showcases of construction projects, completed buildings, properties and developments.</p><h4>Who needs it</h4><p>Construction companies, real estate developers, property marketers and building companies.</p></div>
+<div class="service"><h3>AI-Generated Promotional Images &amp; Flyers</h3><p>Promotional images and advertising flyers for products, services and marketing campaigns.</p><h4>Who needs it</h4><p>SMEs, retailers, restaurants, event organisers, product brands and personal brands.</p></div>
+<div class="service"><h3>Professional Video Editing &amp; Post-Production</h3><p>Scene arrangement, voiceovers, music, sound effects and transitions for polished final videos.</p><h4>Who needs it</h4><p>Businesses, corporate organisations, content creators, social media marketers and individuals.</p></div>
+<div class="service"><h3>Advertising Scriptwriting &amp; Creative Concepts</h3><p>Advertising concepts, storylines and promotional scripts that give campaigns direction and structure.</p><h4>Who needs it</h4><p>Businesses, product brands, marketing teams, entrepreneurs and advertising producers.</p></div>
+<div class="service"><h3>Social Media Content Creation</h3><p>Promotional videos, AI-generated images and advertising materials for social media communication.</p><h4>Who needs it</h4><p>SMEs, entrepreneurs, retailers, personal brands, content creators and restaurants.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="container">
+<div class="section-head"><div class="kicker">05 / Contact</div><h2>Let's work together.</h2><p class="lead">Have a project, job opportunity or collaboration in mind? I would be delighted to hear from you.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3>Get in touch</h3><p class="muted">I welcome enquiries from businesses, brands, creative agencies, recruiters and organisations.</p>
+<div class="contact-list">
+<div class="contact-item"><span>Email</span><a href="mailto:oladimejidavidolaoye@gmail.com">oladimejidavidolaoye@gmail.com</a></div>
+<div class="contact-item"><span>Telephone</span><a href="tel:+2348034626869">+234 803 462 6869</a></div>
+<div class="contact-item"><span>LinkedIn</span><a href="https://www.linkedin.com/in/oladimejiolaoyed2" target="_blank" rel="noopener">linkedin.com/in/oladimejiolaoyed2 ↗</a></div>
+<div class="contact-item"><span>TikTok</span><strong>@Sterling Matrix Productions</strong><p class="small-note">Username supplied; a profile URL was not provided.</p></div>
+<div class="contact-item"><span>Location</span><strong>Lagos, Nigeria</strong></div>
+</div></div>
+<div class="contact-card"><div class="kicker">Let's create something outstanding</div><h3 style="font-family:Georgia,serif;font-size:2rem;font-weight:500">Turn your next idea into a visual experience.</h3><p class="muted">Whether you need an advertisement, product video, business introduction or creative visual content, let's discuss your objectives.</p><div class="hero-actions"><a class="btn primary" href="mailto:oladimejidavidolaoye@gmail.com?subject=Portfolio%20Enquiry">EMAIL ME</a><a class="btn secondary" href="https://www.linkedin.com/in/oladimejiolaoyed2" target="_blank" rel="noopener">CONNECT ON LINKEDIN</a></div></div>
+</div></div></section>
+</main>
+<footer><div class="container"><span><strong>Oladimeji Olaoye David</strong> · Creative Content Producer | AI Video Creator &amp; Editor</span><span>© <span id="year">2026</span> Oladimeji Olaoye David. All Rights Reserved.</span></div></footer>
+</body></html>
